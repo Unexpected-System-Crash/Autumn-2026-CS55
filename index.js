@@ -5,7 +5,7 @@ let httpServer = http.createServer(
         console.log( userRequest.url );
 
         let responseText;
-
+        //if statement for what messages the server will respond to
         if (userRequest.url === '/hi') {
             responseText = 'Hello there.'
         } if (userRequest.url === '/hello') {
